@@ -1224,3 +1224,6 @@ https://edge-live19-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 https://livecdnusa.enlace.plus/enlace/master.m3u8
 
 
+#EXTINF:-1 tvg-chno="" tvg-id="AVTV" tvg-name="AVTV" tvg-logo="https://i.ibb.co/twnFm6mB/unnamed-1.png" group-title="BONOS FLOW TV",AVTV
+http://51.222.9.192:3589/stream/play.m3u8
+
